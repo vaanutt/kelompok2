@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Tentang Kami - Kenyang Bareng Bakery & Cafe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-title { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hero-title text-amber-800 hover:text-amber-900 transition duration-300">
+                Kenyang Bareng Bakery & Cafe
+            </a>
+            <div class="space-x-4 flex items-center">
+                <a href="index.html" class="text-gray-600 hover:text-amber-700">Beranda</a>
+                <a href="menu.html" class="text-gray-600 hover:text-amber-700">Menu</a>
+                <a href="promo.html" class="text-gray-600 hover:text-amber-700">Promo & Event</a>
+                <a href="kontak.html" class="text-amber-700 font-semibold hover:text-amber-900">Kontak</a>
+                <a href="menu.html" class="hidden sm:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-full shadow-sm text-white bg-amber-600 hover:bg-amber-700 transition duration-300">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Content Section -->
+    <section class="py-16 md:py-15">
+        <div class="container mx-auto px-6">
+            <h1 class="hero-title text-5xl font-extrabold text-center text-amber-900 mb-5">
+                Tentang Kami & Hubungi Kami
+            </h1>
+
+            <!-- Bagian Tentang Kami (Our Story) -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 lg:p-12 mb-16">
+                <h2 class="text-4xl font-bold text-amber-800 border-b-2 border-amber-300 pb-3 mb-6">
+                    Kisah Kami
+                </h2>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Kenyang Bareng Bakery & Cafe lahir dari kecintaan kami pada roti yang dipanggang dengan hati dan kopi yang diseduh dengan seni. Sejak 2020, kami berkomitmen untuk menyajikan produk berkualitas tinggi, menggunakan bahan-bahan terbaik, dan mendukung petani lokal. Kami percaya bahwa makanan dan minuman terbaik harus dinikmati bersama, menciptakan momen kehangatan dan kebersamaan.
+                        <br><br>
+                        Tempat kami dirancang untuk menjadi 'rumah kedua' bagi Anda, tempat yang nyaman untuk menghabiskan waktu, bekerja, atau sekadar menikmati secangkir kopi di pagi hari. Kunjungi kami dan rasakan sendiri kehangatan kami.
+                    </p>
+                    <div class="bg-gray-200 rounded-xl shadow-lg h-64 overflow-hidden">
+                         <img src="img/interior_cafe.jpg" alt="Interior Kafe" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/600x400/D2B48C/FFFFFF?text=Interior+Cafe+Kenyang+Bareng';">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bagian Kontak -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                <!-- Kontak Informasi -->
+                <div class="lg:col-span-1 p-6 bg-white rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-amber-800 mb-4">Informasi Kontak</h3>
+                    <div class="space-y-4">
+                        <p class="text-gray-600"><strong>Alamat:</strong> Jl. Kenangan Indah No. 45, Jakarta Selatan</p>
+                        <p class="text-gray-600"><strong>Telepon:</strong> (021) 123-4567</p>
+                        <p class="text-gray-600"><strong>Email:</strong> halo@kenyangbareng.com</p>
+                        <p class="text-gray-600"><strong>Jam Buka:</strong> Setiap hari, 08:00 - 22:00 WIB</p>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="font-semibold text-amber-800 mb-2">Ikuti Kami:</h4>
+                        <div class="flex space-x-4 text-2xl text-amber-600">
+                            <!-- Placeholder untuk Ikon Medsos (gunakan emoji atau SVG) -->
+                            <span title="Instagram">📸</span>
+                            <span title="Facebook">📘</span>
+                            <span title="Twitter/X">🐦</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Kontak -->
+                <div class="lg:col-span-2 p-8 bg-amber-50 rounded-2xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-amber-800 mb-6">Kirim Pesan ke Kami</h3>
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-amber-500 focus:ring-amber-500" placeholder="Nama Anda" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Alamat Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-amber-500 focus:ring-amber-500" placeholder="email@contoh.com" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Pesan Anda</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-amber-500 focus:ring-amber-500" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-amber-600 hover:bg-amber-700 transition duration-300 transform hover:scale-[1.01]">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Lokasi/Peta Placeholder -->
+            <div class="mt-16">
+                <h2 class="text-3xl font-bold text-amber-800 mb-4">Temukan Lokasi Kami</h2>
+                <div class="bg-gray-300 rounded-xl shadow-lg overflow-hidden" style="height: 350px;">
+                    <img src="https://placehold.co/1200x350/B87333/FFFFFF?text=Peta+Lokasi+Kenyang+Bareng" alt="Peta Lokasi" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/1200x350/B87333/FFFFFF?text=Peta+Lokasi+Kenyang+Bareng';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Kenyang Bareng Bakery & Cafe by Kelompok 2. Semua Hak Cipta Dilindungi.</p>
+            <div class="mt-4 space-x-4">
+                <a href="kontak.html" class="text-gray-400 hover:text-amber-500">Tentang Kami</a>
+                <a href="promo.html" class="text-gray-400 hover:text-amber-500">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
